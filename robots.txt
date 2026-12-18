@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /kararly/beta/
 Sitemap: https://dehbrain.github.io/sitemap.xml
