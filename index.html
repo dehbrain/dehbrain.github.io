@@ -4,59 +4,90 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Dehbrain — Sadelik, gizlilik öncelikli mimari ve özenli tasarım anlayışıyla geliştirilen bağımsız mobil uygulamalar.">
-  <meta name="theme-color" content="#FAF9F6">
+  <meta name="theme-color" content="#0B0D12">
   <link rel="canonical" href="https://dehbrain.github.io/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dehbrain">
   <meta property="og:title" content="Dehbrain — Bağımsız Mobil Uygulama Stüdyosu">
-  <meta property="og:description" content="Sadelik ve özenle tasarlanmış, gizlilik öncelikli mobil uygulamalar.">
+  <meta property="og:description" content="Günlük hayata odaklanan, sade ve gizlilik öncelikli mobil deneyimler.">
   <meta property="og:url" content="https://dehbrain.github.io/">
-  <meta property="og:image" content="https://dehbrain.github.io/kararly/assets/kararly-icon.png">
-  <link rel="icon" href="/kararly/assets/kararly-icon.png">
+  <meta property="og:image" content="https://dehbrain.github.io/dehbrain-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" type="image/png" sizes="512x512" href="/dehbrain-favicon.png?v=20261218-4">
+  <link rel="icon" href="/favicon.ico?v=20261218-4" sizes="any">
+  <link rel="apple-touch-icon" href="/dehbrain-favicon.png?v=20261218-4">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
   <title>Dehbrain — Bağımsız Mobil Uygulama Stüdyosu</title>
-  <link rel="stylesheet" href="/studio.css?v=20261218">
+  <link rel="stylesheet" href="/studio.css?v=20261218-4">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap nav">
       <a class="brand" href="/" aria-label="Dehbrain ana sayfa">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M7 5h5.2a6.8 6.8 0 0 1 0 13.6H7z"/>
-            <path d="M11 11.8h6.2"/>
-          </svg>
-        </span>
+        <img class="brand-logo" src="/dehbrain-logo.png?v=20261218-4" width="38" height="38" alt="Dehbrain logosu">
         <span>Dehbrain</span>
       </a>
 
       <nav class="nav-links" aria-label="Ana menü">
         <a href="#apps">Uygulamalar</a>
         <a href="#approach">Yaklaşım</a>
-        <a href="#contact">İletişim</a>
+        <a href="#studio">İletişim</a>
       </nav>
 
-      <a class="nav-cta" href="/kararly/">
-        <span>Kararly</span>
-        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M6 14L14 6M8 6h6v6"/>
-        </svg>
-      </a>
+      <div class="nav-right">
+        <a class="nav-cta" href="/kararly/">
+          <span>Kararly</span>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 14L14 6M8 6h6v6"/>
+          </svg>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Menüyü aç veya kapat" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="wrap mobile-drawer-inner">
+        <a href="#apps">
+          <span>Uygulamalar</span>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 5l5 5-5 5"/></svg>
+        </a>
+        <a href="#approach">
+          <span>Yaklaşım</span>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 5l5 5-5 5"/></svg>
+        </a>
+        <a href="#studio">
+          <span>İletişim</span>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 5l5 5-5 5"/></svg>
+        </a>
+        <a class="drawer-accent" href="/kararly/">
+          <span>Kararly’yi incele</span>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14L14 6M8 6h6v6"/></svg>
+        </a>
+      </div>
     </div>
   </header>
 
   <main>
     <section class="hero">
       <div class="hero-grid-bg" aria-hidden="true"></div>
-      <div class="wrap">
-        <div class="hero-inner">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
           <div class="studio-eyebrow">
-            <span class="status-dot" aria-hidden="true"></span>
+            <span class="pulse-dot" aria-hidden="true"></span>
             <span>Bağımsız Mobil Uygulama Stüdyosu</span>
           </div>
           <h1>Sadelik ve özenle<br><span class="muted-line">tasarlanmış uygulamalar.</span></h1>
-          <p class="hero-lead">Dehbrain; günlük yaşamda gerçek bir ihtiyaca odaklanan, gizlilik öncelikli ve uzun ömürlü mobil deneyimler geliştirir. Tüm ürünlerimizi bu çatı altında inceleyebilirsiniz.</p>
+          <p class="hero-lead">Dehbrain; günlük yaşamda gerçek bir ihtiyaca odaklanan, gizlilik öncelikli ve uzun ömürlü mobil ürünler geliştirir. Yayınladığımız her uygulama ve destek sayfası tek çatı altında.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#apps">
               <span>Uygulamaları incele</span>
@@ -66,20 +97,134 @@
             </a>
             <a class="btn btn-ghost" href="mailto:dehbrain@gmail.com">İletişime geç</a>
           </div>
+          <div class="hero-metrics" aria-label="Stüdyo özeti">
+            <div class="metric-item">
+              <strong>Hesapsız</strong>
+              <span>Kayıt zorunluluğu yok</span>
+            </div>
+            <div class="metric-item">
+              <strong>Native</strong>
+              <span>Android odaklı mimari</span>
+            </div>
+            <div class="metric-item">
+              <strong>Yerel</strong>
+              <span>Cihaz öncelikli veri</span>
+            </div>
+          </div>
         </div>
 
-        <div class="pillars-strip" aria-label="Dehbrain stüdyo standartları">
-          <div class="pillar-item">
-            <strong>Gizlilik Öncelikli</strong>
-            <span>Hesap ve sunucu dayatması olmadan yerel veri mimarisi.</span>
+        <div class="hero-visual">
+          <div class="studio-card-shell">
+            <a class="float-badge badge-app" href="/kararly/" aria-label="Kararly uygulamasını incele">
+              <img src="/kararly/assets/kararly-icon.png" width="30" height="30" alt="">
+              <div>
+                <strong>Kararly</strong>
+                <small>İlk uygulama · 01</small>
+              </div>
+            </a>
+
+            <div class="float-badge badge-privacy" aria-hidden="true">
+              <span class="float-badge-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l7 3v5c0 4.6-3 8.5-7 10-4-1.5-7-5.4-7-10V6l7-3z"/>
+                  <path d="M9.5 12l1.8 1.8 3.7-3.8"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Gizlilik Odaklı</strong>
+                <small>Cihazda saklanan veri</small>
+              </div>
+            </div>
+
+            <div class="studio-card" aria-label="Dehbrain stüdyo kimlik kartı">
+              <div class="card-grid-bg" aria-hidden="true"></div>
+              <div class="card-glow" aria-hidden="true"></div>
+              <div class="card-ring card-ring-outer" aria-hidden="true"></div>
+              <div class="card-ring card-ring-inner" aria-hidden="true"></div>
+
+              <div class="card-top">
+                <span class="card-label">DEHBRAIN</span>
+                <span class="card-status">
+                  <span class="card-dot" aria-hidden="true"></span>
+                  <span>STUDIO · 2026</span>
+                </span>
+              </div>
+
+              <div class="card-center">
+                <img src="/dehbrain-logo-light.png?v=20261218-4" width="640" height="514" alt="Dehbrain stüdyo logosu">
+              </div>
+
+              <div class="card-bottom">
+                <span>Mobil Ürün Stüdyosu</span>
+                <span>dehbrain.github.io</span>
+              </div>
+            </div>
+
+            <div class="card-mobile-chips">
+              <a class="mobile-chip" href="/kararly/">
+                <img src="/kararly/assets/kararly-icon.png" width="26" height="26" alt="">
+                <div>
+                  <strong>Kararly</strong>
+                  <small>İlk uygulama</small>
+                </div>
+              </a>
+              <div class="mobile-chip">
+                <span class="mobile-chip-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3l7 3v5c0 4.6-3 8.5-7 10-4-1.5-7-5.4-7-10V6l7-3z"/>
+                    <path d="M9.5 12l1.8 1.8 3.7-3.8"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Gizlilik Odaklı</strong>
+                  <small>Yerel veri</small>
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="pillar-item">
-            <strong>Yalın Arayüz</strong>
-            <span>Gereksiz adımlardan arındırılmış, net ve dingin kullanım akışı.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="pillars-section" aria-label="Dehbrain stüdyo standartları">
+      <div class="wrap">
+        <div class="pillars-bar">
+          <div class="pillar-cell">
+            <span class="pillar-icon accent" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l7 3v5c0 4.6-3 8.5-7 10-4-1.5-7-5.4-7-10V6l7-3z"/>
+                <path d="M9.5 12l1.8 1.8 3.7-3.8"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Gizlilik Öncelikli</strong>
+              <span>Hesap ve sunucu dayatması olmadan, verileri öncelikle cihazda tutan şeffaf mimari.</span>
+            </div>
           </div>
-          <div class="pillar-item">
-            <strong>Doğal Performans</strong>
-            <span>Platform standartlarına sadık, hızlı ve güvenilir native deneyimler.</span>
+
+          <div class="pillar-cell">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="4"/>
+                <path d="M8 9h8M8 13h5"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Yalın ve Net Arayüz</strong>
+              <span>Karmaşadan uzak, ilk açılışta anlaşılan ve günlük kullanımda yormayan tasarımlar.</span>
+            </div>
+          </div>
+
+          <div class="pillar-cell">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Doğal Performans</strong>
+              <span>Platform standartlarına sadık, hızlı, akıcı ve uzun ömürlü Android deneyimleri.</span>
+            </div>
           </div>
         </div>
       </div>
@@ -90,9 +235,9 @@
         <div class="section-header">
           <div>
             <p class="section-kicker">01 / Portföy</p>
-            <h2>Seçili Uygulamalar</h2>
+            <h2>Yayınlanan Uygulamalar</h2>
           </div>
-          <p class="section-note">Dehbrain geliştirici imzasıyla yayınlanan mobil uygulamalar ve resmi destek sayfaları.</p>
+          <p class="section-note">Dehbrain imzasıyla geliştirilen her uygulama kendi tanıtım sayfasına, gizlilik politikasına ve destek merkezine sahiptir.</p>
         </div>
 
         <!-- Uygulama 01: Kararly -->
@@ -114,7 +259,7 @@
 
               <div class="flagship-copy" style="margin-top:26px">
                 <h4>Kararsızlığı sadeleştiren akıllı karar asistanı.</h4>
-                <p>Şans çarkından önyargısız derin analize uzanan 6 farklı yöntemle seçeneklerinizi berraklaştırır. Üyelik veya sunucu gerektirmez; kararlarınız ve geçmişiniz yalnızca cihazınızda kalır.</p>
+                <p>Şans çarkından önyargısız derin analize uzanan 6 farklı yöntemle seçeneklerinizi berraklaştırır. Hesap açmadan, çevrimdışı öncelikli çalışır; kararlarınız ve geçmişiniz yalnızca cihazınızda kalır.</p>
                 <div class="feature-chips">
                   <span>6 Karar Yöntemi</span>
                   <span>Çevrimdışı Öncelikli</span>
@@ -140,17 +285,20 @@
 
           <div class="flagship-stage" aria-hidden="true">
             <div class="stage-phones">
-              <div class="device-mockup device-back">
-                <img loading="lazy" src="/kararly/assets/deep-analysis.jpg" width="1080" height="1920" alt="">
+              <div class="device-mockup device-left">
+                <img loading="lazy" src="/kararly/assets/quick-elimination.jpg" width="1080" height="1920" alt="">
               </div>
-              <div class="device-mockup device-front">
+              <div class="device-mockup device-center">
                 <img loading="lazy" src="/kararly/assets/home.jpg" width="1080" height="1920" alt="">
+              </div>
+              <div class="device-mockup device-right">
+                <img loading="lazy" src="/kararly/assets/deep-analysis.jpg" width="1080" height="1920" alt="">
               </div>
             </div>
           </div>
         </article>
 
-        <!-- Gelecek uygulamalar eklendiğinde yukarıdaki flagship-card bloğunu çoğaltabilirsiniz -->
+        <!-- Gelecek uygulamalar eklendiğinde flagship-card bloğu çoğaltılarak buraya eklenebilir -->
         <div class="pipeline-grid">
           <article class="pipeline-card upcoming">
             <div class="pipeline-meta">
@@ -163,7 +311,7 @@
             </div>
             <div>
               <h3>Sıradaki Uygulama</h3>
-              <p>Aynı sade tasarım dili ve gizlilik odaklı mimariyle yeni bir mobil ürün üzerinde çalışıyoruz. Yayınlandığında bu vitrinde yerini alacak.</p>
+              <p>Aynı sade tasarım disiplini ve gizlilik öncelikli mimariyle yeni bir mobil ürün üzerinde çalışıyoruz. Yayınlandığında bu vitrinde yerini alacak.</p>
             </div>
           </article>
 
@@ -179,44 +327,79 @@
             </div>
             <div>
               <h3>Öneri ve Geri Bildirim</h3>
-              <p>Uygulamalarımız hakkında sorularınız, önerileriniz veya iş birliği talepleriniz için doğrudan ulaşabilirsiniz.</p>
+              <p>Uygulamalarımız hakkında sorularınız, hata bildirimleriniz veya iş birliği talepleriniz için doğrudan geliştiriciye yazabilirsiniz.</p>
             </div>
-            <a class="text-action" href="mailto:dehbrain@gmail.com">
-              <span>dehbrain@gmail.com</span>
-              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/>
-              </svg>
-            </a>
+            <div class="contact-actions">
+              <a class="text-action" href="mailto:dehbrain@gmail.com">
+                <span>dehbrain@gmail.com</span>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/>
+                </svg>
+              </a>
+              <button class="copy-btn" type="button" data-copy="dehbrain@gmail.com" aria-label="E-posta adresini kopyala">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span>Kopyala</span>
+              </button>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
     <section id="approach" class="section craft-section">
+      <img class="craft-watermark" src="/dehbrain-logo-light.png?v=20261218-4" width="640" height="514" alt="" aria-hidden="true">
       <div class="wrap">
         <div class="section-header">
           <div>
             <p class="section-kicker">02 / Yaklaşım</p>
-            <h2>Her ürünümüzü yönlendiren<br>üç temel ilke.</h2>
+            <h2>Gösterişten uzak,<br>güven veren yazılım.</h2>
           </div>
-          <p class="section-note">Gösterişli kalabalıklar yerine uzun süre keyifle kullanılacak, güven veren yazılımlar üretiyoruz.</p>
+          <p class="section-note">Gereksiz karmaşadan arınmış, yıllarca keyifle kullanılacak sade ve dengeli dijital ürünler geliştiriyoruz.</p>
         </div>
 
         <div class="craft-grid">
           <div class="craft-item">
             <span class="craft-num">01</span>
             <h3>Veri Mahremiyeti</h3>
-            <p>Kullanıcı verilerini sunucularda toplamak yerine cihazda saklayan, gereksiz hesap zorunluluğu dayatmayan şeffaf mimariler kurarız.</p>
+            <p>Kullanıcı verilerini sunucularda toplamak yerine cihazda saklayan, gereksiz hesap zorunluluğu dayatmayan şeffaf yapılar kurarız.</p>
           </div>
           <div class="craft-item">
             <span class="craft-num">02</span>
-            <h3>Zanaat ve Sadelik</h3>
-            <p>Her ekranı yalnızca gerçekten anlamlı öğeler kalana kadar sadeleştirir; tipografi, ritim ve kullanım akışında ayrıntılara özen gösteririz.</p>
+            <h3>Tasarım Disiplini</h3>
+            <p>Her ekranı yalnızca gerçekten anlamlı öğeler kalana kadar sadeleştirir; tipografi, ritim ve erişilebilirliğe özen gösteririz.</p>
           </div>
           <div class="craft-item">
             <span class="craft-num">03</span>
-            <h3>Sürdürülebilir Kalite</h3>
-            <p>Geçici trendler yerine kararlı çalışan, erişilebilirlik standartlarına uygun ve yıllarca güvenle kullanılabilecek ürünler geliştiririz.</p>
+            <h3>Uzun Ömürlü Mimari</h3>
+            <p>Geçici trendler yerine kararlı çalışan, güncel platform standartlarına uyumlu ve bakımı sürdürülebilir uygulamalar üretiriz.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="studio" class="cta-section">
+      <div class="wrap">
+        <div class="cta-banner">
+          <div class="cta-brand">
+            <div class="cta-logo-box" aria-hidden="true">
+              <img src="/dehbrain-logo-light.png?v=20261218-4" width="640" height="514" alt="">
+            </div>
+            <div>
+              <h2>Bir fikriniz ya da destek talebiniz mi var?</h2>
+              <p>Tüm Dehbrain uygulamaları için geri bildirim, öneri ve teknik destek taleplerinizi doğrudan iletebilirsiniz.</p>
+            </div>
+          </div>
+          <div class="cta-buttons">
+            <a class="btn btn-primary" href="mailto:dehbrain@gmail.com">
+              <span>E-posta gönder</span>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/>
+              </svg>
+            </a>
+            <a class="btn btn-ghost" href="/kararly/support/">Kararly Destek</a>
           </div>
         </div>
       </div>
@@ -227,12 +410,7 @@
     <div class="wrap footer-main">
       <div class="footer-brand">
         <a class="brand" href="/">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M7 5h5.2a6.8 6.8 0 0 1 0 13.6H7z"/>
-              <path d="M11 11.8h6.2"/>
-            </svg>
-          </span>
+          <img class="brand-logo" src="/dehbrain-logo.png?v=20261218-4" width="38" height="38" alt="Dehbrain logosu">
           <span>Dehbrain</span>
         </a>
         <p>Sadelik, gizlilik öncelikli mimari ve özenli mühendislik ile geliştirilen bağımsız mobil uygulamalar.</p>
@@ -259,5 +437,58 @@
       <span>dehbrain.github.io</span>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var toggle = document.querySelector(".menu-toggle");
+      var drawer = document.getElementById("mobile-drawer");
+      if (toggle && drawer) {
+        function closeMenu() {
+          toggle.setAttribute("aria-expanded", "false");
+          drawer.classList.remove("is-open");
+        }
+        toggle.addEventListener("click", function () {
+          var expanded = toggle.getAttribute("aria-expanded") === "true";
+          toggle.setAttribute("aria-expanded", String(!expanded));
+          drawer.classList.toggle("is-open", !expanded);
+        });
+        drawer.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", closeMenu);
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") closeMenu();
+        });
+      }
+
+      document.querySelectorAll("[data-copy]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var text = btn.getAttribute("data-copy");
+          var label = btn.querySelector("span");
+          if (!label) return;
+          function markCopied() {
+            var prev = label.textContent;
+            label.textContent = "Kopyalandı ✓";
+            btn.classList.add("is-copied");
+            setTimeout(function () {
+              label.textContent = prev;
+              btn.classList.remove("is-copied");
+            }, 2200);
+          }
+          if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(text).then(markCopied).catch(function () {});
+          } else {
+            var ta = document.createElement("textarea");
+            ta.value = text;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand("copy"); markCopied(); } catch (err) {}
+            document.body.removeChild(ta);
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
