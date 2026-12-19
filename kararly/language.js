@@ -57,5 +57,13 @@
  if(requestedLanguage==='tr'||requestedLanguage==='en') localStorage.setItem(key,requestedLanguage);
  let lang=(requestedLanguage==='tr'||requestedLanguage==='en')?requestedLanguage:(savedLanguage==='tr'||savedLanguage==='en')?savedLanguage:(browserLanguage.startsWith('tr')?'tr':'en');
  if(!document.querySelector('.language-menu')){const menu=document.createElement('details');menu.className='language-menu language-fallback';menu.style.cssText='position:absolute;top:12px;right:16px;z-index:70;background:#fff;padding:6px;border-radius:10px';menu.innerHTML='<summary data-tr="Dil / Language" data-en="Language">Dil / Language</summary><div><button type="button" data-language="tr">Türkçe</button><button type="button" data-language="en">English</button></div>';const header=document.querySelector('.site-header');(header||document.body).appendChild(menu)}
- document.querySelectorAll('[data-language]').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.language;localStorage.setItem(key,lang);location.reload()}));apply();
+ document.querySelectorAll('[data-language]').forEach(button=>button.addEventListener('click',()=>{
+  const selectedLanguage=button.dataset.language;
+  if(selectedLanguage!=='tr'&&selectedLanguage!=='en')return;
+  localStorage.setItem(key,selectedLanguage);
+  const url=new URL(location.href);
+  url.searchParams.set('lang',selectedLanguage);
+  location.assign(url.href);
+ }));
+ apply();
 })();
