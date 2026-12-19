@@ -157,6 +157,12 @@ footer[id] {
   background: rgba(255, 255, 255, 0.58);
   border: 1px solid var(--line);
 }
+.language-menu { position: relative; font-size: .85rem; font-weight: 700; }
+.language-fallback { position: absolute; top: 12px; right: 16px; z-index: 70; }
+.language-menu summary { cursor: pointer; padding: 8px 10px; white-space: nowrap; }
+.language-menu > div { position: absolute; right: 0; top: 100%; display: grid; min-width: 140px; padding: 6px; background: #fff; border: 1px solid #ddd; border-radius: 12px; box-shadow: 0 8px 24px #0002; }
+.language-menu button { border: 0; background: transparent; padding: 10px; text-align: left; cursor: pointer; font: inherit; }
+.language-menu button:hover, .language-menu button[aria-pressed="true"] { background: #eee; }
 
 .nav-links a {
   padding: 7px 15px;
@@ -1524,6 +1530,9 @@ footer[id] {
 }
 
 @media (max-width: 720px) {
+  .nav-right > .nav-cta { display: none; }
+  .nav-right { gap: 4px; }
+  .nav-right .language-menu summary { padding: 6px; font-size: .75rem; }
   .wrap {
     width: min(100% - 32px, 1180px);
   }
